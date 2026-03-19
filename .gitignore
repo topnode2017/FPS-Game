@@ -1,0 +1,15 @@
+# Roblox place files (built artifacts)
+*.rbxl
+*.rbxlx
+
+# Wally packages (re-installable)
+/Packages/
+wally.lock
+
+# IDE
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store

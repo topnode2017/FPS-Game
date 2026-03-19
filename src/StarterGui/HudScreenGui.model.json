@@ -1,0 +1,17 @@
+{
+	"className": "ScreenGui",
+	"properties": {
+		"Name": {
+			"String": "HudScreenGui"
+		},
+		"ResetOnSpawn": {
+			"Bool": false
+		},
+		"IgnoreGuiInset": {
+			"Bool": true
+		},
+		"ZIndexBehavior": {
+			"Enum": 1
+		}
+	}
+}

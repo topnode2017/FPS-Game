@@ -1,0 +1,33 @@
+return {
+	-- Movement
+	WALK_SPEED = 16,
+	SPRINT_SPEED = 24,
+	CROUCH_SPEED = 8,
+	JUMP_POWER = 50,
+
+	-- Combat
+	MAX_HEALTH = 100,
+	RESPAWN_TIME = 5,
+	MAX_HIT_DISTANCE = 1000,
+	HIT_VALIDATION_TOLERANCE = 5,
+
+	-- Round
+	WARMUP_DURATION = 15,
+	ROUND_DURATION = 300,
+	END_DURATION = 10,
+	MIN_PLAYERS_TO_START = 1,
+	SCORE_TO_WIN = 50,
+
+	-- Teams
+	TEAM_A = "Alpha",
+	TEAM_B = "Bravo",
+
+	-- NPCs
+	NPC_COUNT = 3,
+	NPC_HEALTH = 100,
+	NPC_RESPAWN_TIME = 5,
+	NPC_WALK_SPEED = 10,
+
+	-- Networking
+	FIRE_RATE_TOLERANCE = 1.15,
+}
